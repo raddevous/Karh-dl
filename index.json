@@ -16,7 +16,7 @@
       "backgroundCount": 0,
       "sizeBytes": 7878,
       "sha256": "880a712f54ebb6186ab30e0227c9c476af5420f85672b504076094508c467305",
-      "url": "https://github.com/raddevous/Karh-dl/releases/download/prebuilt-v1/folk-1.khp"
+      "url": "https://github.com/raddevous/Karh-dl/releases/download/dlc-v1/folk-1.khp"
     },
     {
       "id": "org.karahub.sampler.singalong",
@@ -32,7 +32,7 @@
       "backgroundCount": 0,
       "sizeBytes": 6091,
       "sha256": "ee15ea3927a3fea4f657a563ea08c0c167987aa6e2c4c6de80e092eb2587603b",
-      "url": "https://github.com/raddevous/Karh-dl/releases/download/prebuilt-v1/singalong-1.khp"
+      "url": "https://github.com/raddevous/Karh-dl/releases/download/dlc-v1/singalong-1.khp"
     },
     {
       "id": "org.karahub.sampler.extras",
@@ -48,7 +48,7 @@
       "backgroundCount": 3,
       "sizeBytes": 4356822,
       "sha256": "542428eab2da8987fd8605fc906972dd127c3f87c1e0128fd6dc3015a1e02133",
-      "url": "https://github.com/raddevous/Karh-dl/releases/download/prebuilt-v1/extras-1.khp"
+      "url": "https://github.com/raddevous/Karh-dl/releases/download/dlc-v1/extras-1.khp"
     }
   ]
 }
