@@ -1,0 +1,17 @@
+{
+  "recommended": {
+    "local": [
+      { "title": "PH item", "image": "aff-int-1.pn", "url": "https://jblstore.com.ph/collections/bluetooth-speakers/products/jbl-xtreme-5" },
+      { "title": "...", "image": "aff-int-2.png", "url": "https://jblstore.com.ph/collections/bluetooth-speakers/products/jbl-xtreme-5" }
+    ],
+    "international": [
+      { "title": "PH item", "image": "aff-int-1.pn", "url": "https://www.amazon.com/JBL-PartyBox-Go-Plus-Portable/dp/B0GHY8379D/ref=ast_sto_dp_puis?th=1" },
+      { "title": "...", "image": "aff-int-2.png", "url": "amazon.com/JBL-PartyBox-Go-Essential-built/dp/B0CW89H6L6/ref=ast_sto_dp_puis" }
+
+    ]
+  },
+  "donate": {
+    "local": { "name": "Scan or tap", "image": "don-loc.png", "url": null },
+    "international": { "name": "Scan or tap", "image": "don-int-pp.png", "url": "https://www.paypal.com/paypalme/radneyvousYT" }
+  }
+}
