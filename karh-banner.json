@@ -11,6 +11,7 @@
     ]
   },
   "donate": {
+    "description": "Support KaraHub development — every bit helps!",
     "local": { "name": "Scan or tap", "image": "don-loc.png", "url": null },
     "international": { "name": "Scan or tap", "image": "don-int-pp.png", "url": "https://www.paypal.com/paypalme/radneyvousYT" }
   }
