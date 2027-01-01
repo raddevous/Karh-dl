@@ -1,7 +1,7 @@
 {
   "recommended": {
     "local": [
-      { "title": "PH item", "image": "aff-int-1.pn", "url": "https://jblstore.com.ph/collections/bluetooth-speakers/products/jbl-xtreme-5" },
+      { "title": "PH item", "image": "aff-int-1.png", "url": "https://jblstore.com.ph/collections/bluetooth-speakers/products/jbl-xtreme-5" },
       { "title": "...", "image": "aff-int-2.png", "url": "https://jblstore.com.ph/collections/bluetooth-speakers/products/jbl-xtreme-5" }
     ],
     "international": [
